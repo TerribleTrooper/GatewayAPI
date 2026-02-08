@@ -31,3 +31,4 @@
 /Users/timad/Documents/GatewayAPI/GatewayAPI/obj/Debug/net8.0/GatewayAPI.pdb
 /Users/timad/Documents/GatewayAPI/GatewayAPI/obj/Debug/net8.0/GatewayAPI.genruntimeconfig.cache
 /Users/timad/Documents/GatewayAPI/GatewayAPI/obj/Debug/net8.0/ref/GatewayAPI.dll
+/Users/timad/Documents/GatewayAPI/GatewayAPI/obj/Debug/net8.0/GatewayAPI.sourcelink.json
